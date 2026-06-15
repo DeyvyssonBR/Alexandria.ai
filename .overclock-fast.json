@@ -1,0 +1,13 @@
+{
+  "_note": "Drop these env vars before launching Overclock.exe to get faster boot + lower I/O latency. They don't bypass any safety; they only skip non-essential work the app does at startup that competes with the Claude PTY for I/O.",
+  "env": {
+    "OVERCLOCK_NO_PROVIDER_ENCRYPTION": "1",
+    "OVERCLOCK_DISABLE_GPU": "1",
+    "OVERCLOCK_NO_CDP": "1",
+    "OVERCLOCK_DISCORD_RICH_PRESENCE": "0",
+    "OVERCLOCK_UPDATE_CHANNEL": "stable",
+    "ELECTRON_DISABLE_GPU": "1",
+    "ELECTRON_ENABLE_LOGGING": "0",
+    "ELECTRON_NO_ATTACH_CONSOLE": "1"
+  }
+}
