@@ -38,9 +38,11 @@ module.exports = {
     ],
   },
   win: {
-    target: ['portable', 'nsis'],
+    target: 'portable',
     executableName: 'alexandria-ia',
+    signtoolOptions: null,
   },
+  forceCodeSigning: false,
   nsis: {
     oneClick: true,
     perMachine: false,
